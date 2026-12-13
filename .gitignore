@@ -3,3 +3,5 @@ notion-*.json
 notion-*.md
 pdf_extract/
 *.pdf
+inner.txt
+inner.html
